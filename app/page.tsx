@@ -21,12 +21,13 @@ export default function Home() {
   return (
     <main className="flex min-h-screen flex-col items-center justify-between bg-black px-8 pb-32 pt-24 text-white">
       <div className="z-10 w-full max-w-sm items-center justify-between text-sm lg:flex">
-        <p className="fixed left-0 top-0 flex w-full justify-center border-b  border-neutral-800 bg-zinc-800/30 bg-gradient-to-b from-inherit pb-4 pt-6 backdrop-blur-2xl lg:static lg:w-auto lg:rounded-xl lg:border lg:bg-gray-200 lg:bg-zinc-800/30 lg:p-4">
+        <h1 className="fixed left-0 top-0 flex w-full justify-center border-b  border-neutral-800 bg-zinc-800/30 bg-gradient-to-b from-inherit pb-4 pt-6 backdrop-blur-2xl lg:static lg:w-auto lg:rounded-xl lg:border lg:bg-gray-200 lg:bg-zinc-800/30 lg:p-4">
           Purdue Hackers&nbsp;
           <strong className="font-bold">Bar</strong>
-        </p>
+        </h1>
         <div className="pointer-events-none fixed bottom-0 left-0 flex h-48 w-full items-end justify-center bg-gradient-to-t from-black via-black pb-12 lg:static lg:h-auto lg:w-auto lg:bg-none lg:pb-0">
           <motion.button
+            aria-label="Shuffle ingredients"
             className="pointer-events-auto"
             onClick={() => {
               const randomDrinks = [...DRINKS]
@@ -79,7 +80,8 @@ export default function Home() {
       </ul>
 
       <footer className="opacity-50">
-        by{" "}
+        <a className="underline" href="https://events.purduehackers.com/hack-night">Hack Night</a>
+        {" · "}by{" "}
         <a
           href="https://lachlanjc.com"
           target="_blank"
