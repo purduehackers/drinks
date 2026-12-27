@@ -27,7 +27,6 @@ export default function Home() {
         </h1>
         <div className="pointer-events-none fixed bottom-0 left-0 flex h-48 w-full items-end justify-center bg-gradient-to-t from-black via-black pb-12 lg:static lg:h-auto lg:w-auto lg:bg-none lg:pb-0">
           <motion.button
-            aria-label="Shuffle ingredients"
             className="pointer-events-auto"
             onClick={() => {
               const randomDrinks = [...DRINKS]
@@ -80,8 +79,7 @@ export default function Home() {
       </ul>
 
       <footer className="opacity-50">
-        <a className="underline" href="https://events.purduehackers.com/hack-night">Hack Night</a>
-        {" · "}by{" "}
+        by{" "}
         <a
           href="https://lachlanjc.com"
           target="_blank"
